@@ -123,7 +123,7 @@ services:
     # from the message-api-ready container below.
 
   message-api-ready:
-    image: curlimages/curl:latest@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93
+    image: curlimages/curl:latest@sha256:7e4453d5b75226300a567e6b7b865d8c0da503d1550bbf5cd57849d69c8d9d4c
     container_name: bff-message-int-message-api-ready
     depends_on:
       message-api:
@@ -169,7 +169,7 @@ services:
     # from the core-api-ready container below.
 
   core-api-ready:
-    image: curlimages/curl:latest@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93
+    image: curlimages/curl:latest@sha256:7e4453d5b75226300a567e6b7b865d8c0da503d1550bbf5cd57849d69c8d9d4c
     container_name: bff-message-int-core-api-ready
     depends_on:
       core-api:
@@ -205,7 +205,7 @@ services:
       - backend
 
   project-api-ready:
-    image: curlimages/curl:latest@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93
+    image: curlimages/curl:latest@sha256:7e4453d5b75226300a567e6b7b865d8c0da503d1550bbf5cd57849d69c8d9d4c
     container_name: bff-message-int-project-api-ready
     depends_on:
       project-api:
